@@ -30,7 +30,7 @@ and you will receive
 > usbblaster_spi, pickit2_spi, ch341a_spi.
 > root@DT-166:/#
 
-For me, ist is the ch341a_spi very important.
+For me the ch341a_spi is most/very important.
 It's a very cheap and in my opinion well going programmer
 
 Images later...
