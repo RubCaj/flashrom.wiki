@@ -8,8 +8,11 @@
  "/any/path/you/like/rev_1955"
 
 `cd /any/path/you/like/rev_1955`
+
 `make`
+
 `make install`
+
 and you will receive 
 
 `flashrom`
