@@ -4,7 +4,7 @@
 
 `svn co -r 1955 https://code.coreboot.org/svn/flashrom/tags/0.9.9/ rev_1955`
  
- you receive "only" the newest flashrom source Revision 1955 in the path 
+ you receive "only" the newest flashrom source revision 1955 in the path 
  "/any/path/you/like/rev_1955"
 
 `cd /any/path/you/like/rev_1955`
